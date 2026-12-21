@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>LVGL Pro embed example</title>
+	<style>
+		body { font-family: system-ui, sans-serif; max-width: 60rem; margin: 2rem auto; padding: 0 1rem; }
+		iframe { width: 100%; height: 30rem; border: 0.0625rem solid #ccc; border-radius: 0.5rem; }
+	</style>
+</head>
+<body>
+	<h1>Counter</h1>
+	<p>A live LVGL Pro preview. Edit the XML on the right; reloading brings the original back.</p>
+	<iframe id="preview" title="LVGL Pro preview" loading="lazy" sandbox="allow-scripts"></iframe>
+	<script>
+		// Served from GitHub, so the page can live on any host, even plain http.
+		const project = 'https://github.com/mrhubbs/example-lvgl-pro-embedded-preview/tree/main/counter';
+		document.getElementById('preview').src =
+			'https://static.lvgl.io/embed?project=' + encodeURIComponent(project) + '&code=right';
+	</script>
+</body>
+</html>

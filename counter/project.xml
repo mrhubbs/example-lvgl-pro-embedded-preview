@@ -1,0 +1,7 @@
+<project lvgl_version="9.6.0" name="Counter">
+	<targets>
+		<target name="panel">
+			<display width="320" height="240" />
+		</target>
+	</targets>
+</project>

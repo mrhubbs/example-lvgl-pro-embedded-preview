@@ -1,0 +1,11 @@
+{
+    "format": 1,
+    "name": "Counter",
+    "lvglVersion": "9.6.0",
+    "defaultFile": "screens/home.xml",
+    "files": [
+        "globals.xml",
+        "project.xml",
+        "screens/home.xml"
+    ]
+}

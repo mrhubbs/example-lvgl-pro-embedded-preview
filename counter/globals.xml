@@ -1,0 +1,17 @@
+<globals>
+	<consts>
+		<color name="color_bg" value="0x1B1F27" />
+		<color name="color_accent" value="0xE55213" />
+		<color name="color_text" value="0xFFFFFF" />
+		<int name="space" value="16" />
+	</consts>
+
+	<subjects>
+		<int name="count" value="3" min_value="0" max_value="10" />
+	</subjects>
+
+	<styles>
+		<style name="style_screen" bg_color="{color_bg}" bg_opa="100%" text_color="{color_text}" />
+		<style name="style_button" bg_color="{color_accent}" radius="24" />
+	</styles>
+</globals>
